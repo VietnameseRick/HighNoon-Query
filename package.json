@@ -1,0 +1,16 @@
+{
+  "name": "highnoon-query",
+  "version": "1.0.0",
+  "description": "Query script for HighNoon contract information",
+  "main": "information-scripts.js",
+  "scripts": {
+    "test": "node test-query.js",
+    "start": "node test-query.js"
+  },
+  "dependencies": {
+    "ethers": "^6.8.0"
+  },
+  "keywords": ["ethereum", "blockchain", "highnoon", "query"],
+  "author": "",
+  "license": "MIT"
+} 
